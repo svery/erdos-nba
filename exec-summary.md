@@ -1,0 +1,3 @@
+# Executive Summary
+
+Every year, NBA players miss hundreds of games due to injury. These injuries are understood to be a natural consequence of the intense physical strain basketball places on the body, but remain unpredictable. They negatively impact player health, fan experience, and team win probability. Our goal is to create a model that accurately predicts player injury risk. We collated injury reports and game statistics into a database. Taking in a player’s injury history and workload to date, we trained an XGBoost model to predict their risk of injury in the next 7 days, the probable location of said injury, and the anticipated severity of the injury.
